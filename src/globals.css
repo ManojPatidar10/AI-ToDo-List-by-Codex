@@ -1,0 +1,430 @@
+:root {
+  --ink: #14213d;
+  --muted: #667085;
+  --line: #dde5ee;
+  --paper: #f6f8fb;
+  --panel: #ffffff;
+  --teal: #0f766e;
+  --coral: #d15b47;
+  --gold: #b8871f;
+  --blue: #2563eb;
+  --shadow: 0 18px 50px rgba(20, 33, 61, 0.11);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.auth-shell {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #f7fbff 0%, #edf7f4 48%, #fff5ef 100%);
+}
+
+.auth-panel,
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.auth-panel {
+  width: min(440px, 100%);
+  padding: 28px;
+  display: grid;
+  gap: 18px;
+}
+
+.brand-mark,
+.icon-button,
+.proposal-actions button,
+.input-line button {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+}
+
+.brand-mark {
+  background: var(--ink);
+  color: white;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(2rem, 8vw, 3.5rem);
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+h2 {
+  font-size: 1.1rem;
+}
+
+label {
+  display: grid;
+  gap: 8px;
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 0.86rem;
+}
+
+.input-row,
+.input-line,
+.trip-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.input-row,
+.input-line input,
+.trip-form input {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fbfdff;
+}
+
+.input-row {
+  padding: 0 12px;
+}
+
+input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  padding: 13px 4px;
+  color: var(--ink);
+}
+
+.primary,
+.soft-button {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 8px;
+  padding: 0 15px;
+  font-weight: 800;
+}
+
+.primary {
+  background: var(--teal);
+  color: white;
+}
+
+.soft-button,
+.input-line button {
+  background: #eaf3f2;
+  color: var(--teal);
+}
+
+small,
+.muted {
+  color: var(--muted);
+}
+
+.app-shell {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  padding: 18px;
+  display: grid;
+  gap: 18px;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0 10px;
+  backdrop-filter: blur(18px);
+  background: rgba(246, 248, 251, 0.84);
+}
+
+.eyebrow {
+  color: var(--teal);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 900;
+  font-size: 0.72rem;
+}
+
+.icon-button {
+  background: var(--ink);
+  color: white;
+}
+
+.metrics,
+.grid-two,
+.bucket-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.grid-two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+
+.metric-card {
+  min-height: 112px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: white;
+}
+
+.metric-card span {
+  color: var(--coral);
+}
+
+.metric-card p {
+  margin-top: 10px;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.metric-card strong {
+  display: block;
+  margin-top: 4px;
+  font-size: 1.35rem;
+}
+
+.panel {
+  padding: 18px;
+  display: grid;
+  gap: 14px;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.proposal-list,
+.task-list,
+.timeline,
+.expense-list {
+  display: grid;
+  gap: 10px;
+}
+
+.proposal,
+.task-card,
+.integration-card,
+.trip-card,
+.bucket-card,
+.expense-list article,
+.timeline-row {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fbfdff;
+}
+
+.proposal,
+.task-card,
+.integration-card,
+.expense-list article,
+.timeline-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+}
+
+.proposal p,
+.task-card p,
+.integration-card p,
+.timeline-row p,
+.trip-card p,
+.bucket-card p {
+  color: var(--muted);
+  margin-top: 4px;
+  line-height: 1.4;
+}
+
+.proposal-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.proposal-actions button:first-child {
+  background: #e8f7ef;
+  color: var(--teal);
+}
+
+.proposal-actions button:last-child {
+  background: #fff0ec;
+  color: var(--coral);
+}
+
+.pill {
+  flex: 0 0 auto;
+  padding: 7px 9px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 900;
+}
+
+.pill.high {
+  background: #fff0ec;
+  color: var(--coral);
+}
+
+.pill.medium {
+  background: #fff7df;
+  color: var(--gold);
+}
+
+.pill.low {
+  background: #eaf3f2;
+  color: var(--teal);
+}
+
+.timeline-row time {
+  width: 58px;
+  color: var(--blue);
+  font-weight: 900;
+}
+
+.integration-card {
+  align-items: flex-start;
+}
+
+.integration-card span {
+  display: block;
+  margin-top: 8px;
+  color: var(--blue);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.trip-form {
+  align-items: stretch;
+}
+
+.trip-form input {
+  min-height: 44px;
+}
+
+.trip-card,
+.bucket-card {
+  padding: 13px;
+}
+
+.link-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.link-row a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--teal);
+  font-weight: 900;
+}
+
+.bucket-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.progress {
+  height: 8px;
+  margin: 12px 0 8px;
+  border-radius: 999px;
+  background: #e5eaf0;
+  overflow: hidden;
+}
+
+.progress span {
+  display: block;
+  height: 100%;
+  background: var(--coral);
+}
+
+@media (max-width: 760px) {
+  .app-shell {
+    padding: 14px;
+  }
+
+  .topbar h1 {
+    font-size: 1.75rem;
+  }
+
+  .metrics,
+  .grid-two,
+  .bucket-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .metric-card {
+    min-height: 96px;
+  }
+
+  .proposal,
+  .integration-card,
+  .task-card {
+    align-items: flex-start;
+  }
+
+  .trip-form,
+  .proposal,
+  .integration-card {
+    flex-direction: column;
+  }
+
+  .proposal-actions {
+    width: 100%;
+  }
+
+  .proposal-actions button {
+    flex: 1;
+  }
+}
