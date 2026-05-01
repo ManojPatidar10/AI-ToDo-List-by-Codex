@@ -21,6 +21,11 @@ npm run dev
 
 Open `http://localhost:3000`.
 
+## Live deployment
+
+- Production alias: https://here-is-your-first-task-end.vercel.app
+- Deployment URL: https://here-is-your-first-task-n8pveexlo.vercel.app
+
 ## Production setup
 
 Copy `.env.example` to your deployment environment and add real provider credentials for:
